@@ -157,14 +157,17 @@ PROBLEM → UNDERSTAND → BREAK DOWN → FIND LOGIC → IMPLEMENT → TEST → 
 
 <img src="https://capsule-render.vercel.app/api?type=rect&color=0:020617,100:7c3aed&height=2&width=100%25"/>
 
-
-## `05` &nbsp;CONTRIBUTION SNAKE
+## `04` &nbsp;CONTRIBUTION SNAKE
 
 <div align="center">
 
-<img src="https://raw.githubusercontent.com/MohamedEmam8954/MohamedEmam8954/output/github-contribution-grid-snake-dark.svg" width="100%"/>
+<picture>
+  <source media="(prefers-color-scheme: dark)" srcset="https://raw.githubusercontent.com/MohamedEmam8954/MohamedEmam8954/output/github-contribution-grid-snake-dark.svg" />
+  <source media="(prefers-color-scheme: light)" srcset="https://raw.githubusercontent.com/MohamedEmam8954/MohamedEmam8954/output/github-contribution-grid-snake.svg" />
+  <img alt="Snake animation of my GitHub contributions" src="https://raw.githubusercontent.com/MohamedEmam8954/MohamedEmam8954/output/github-contribution-grid-snake.svg" width="100%" />
+</picture>
 
-<sub>⚙️ animated contribution graph — auto-updates daily via GitHub Actions (setup file included below)</sub>
+<sub>🐍 My GitHub contributions, updated daily</sub>
 
 </div>
 
@@ -172,7 +175,7 @@ PROBLEM → UNDERSTAND → BREAK DOWN → FIND LOGIC → IMPLEMENT → TEST → 
 
 <img src="https://capsule-render.vercel.app/api?type=rect&color=0:020617,100:7c3aed&height=2&width=100%25"/>
 
-## `06` &nbsp;FEATURED WORK
+## `05` &nbsp;FEATURED WORK
 
 <div align="center">
 
@@ -186,7 +189,7 @@ PROBLEM → UNDERSTAND → BREAK DOWN → FIND LOGIC → IMPLEMENT → TEST → 
 
 <br>
 
-## `07` &nbsp;PHILOSOPHY
+## `06` &nbsp;PHILOSOPHY
 
 <div align="center">
 
@@ -210,7 +213,7 @@ PROBLEM → UNDERSTAND → BREAK DOWN → FIND LOGIC → IMPLEMENT → TEST → 
 
 <div align="center">
 
-### `08` &nbsp;LET'S BUILD SOMETHING
+### `07` &nbsp;LET'S BUILD SOMETHING
 
 <a href="https://my-portfolio-github-io-eight.vercel.app/"><img src="https://img.shields.io/badge/%F0%9F%8C%90%20PORTFOLIO-7C3AED?style=for-the-badge"/></a>
 <a href="https://www.linkedin.com/in/mohamed-emam-969575235/"><img src="https://img.shields.io/badge/%F0%9F%92%BC%20LINKEDIN-0A66C2?style=for-the-badge"/></a>
