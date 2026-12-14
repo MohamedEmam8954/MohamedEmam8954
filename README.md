@@ -61,7 +61,7 @@ I'm continuously deepening my foundation in architecture, algorithms, databases,
 🗄️  Deep-diving SQL & database design
 🌐  Exploring OS & Computer Networks
 ✨  Practicing motion & micro-interactions
-📫  emamm2494@gmail.com
+📫  ‪mohamed.emam.dev1@gmail.com‬‏
 ```
 
 </td>
